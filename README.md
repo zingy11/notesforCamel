@@ -1,3 +1,9 @@
+cpan some bk
+modern p
+https://github.com/chromatic/little_plack_book
+
+
+
 0. the libs
 1. compatibility
 
